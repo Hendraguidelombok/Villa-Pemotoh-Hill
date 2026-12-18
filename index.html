@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villa Pemotoh Hill - Liburan Keluarga & Rombongan di Lombok Tengah</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        tropis: {
+                            50: '#f3f7f4',
+                            100: '#e2ece5',
+                            600: '#2d5a42',
+                            700: '#224733',
+                            800: '#1a3828',
+                            900: '#12281c',
+                        },
+                        krem: {
+                            50: '#fcfaf6',
+                            100: '#f6f0e6',
+                            200: '#ebe0cd',
+                        },
+                        emas: {
+                            400: '#d4a359',
+                            500: '#c08c3e',
+                            600: '#a3712b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-krem-50 text-stone-800 antialiased selection:bg-tropis-600 selection:text-white">
+
+    <!-- Navigasi Utama -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-krem-50/90 backdrop-blur-md border-b border-krem-200 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <!-- Logo Brand -->
+            <a href="#beranda" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 rounded-xl bg-tropis-700 text-emas-400 flex items-center justify-center shadow-sm group-hover:bg-tropis-800 transition-colors">
+                    <i class="fa-solid fa-mountain-sun text-base"></i>
+                </div>
+                <div class="leading-tight">
+                    <span class="font-serif font-bold text-lg text-tropis-900 block">Villa Pemotoh Hill</span>
+                    <span class="text-[10px] tracking-widest uppercase text-emas-600 font-semibold block">Lombok Tengah</span>
+                </div>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+                <a href="#fasilitas" class="hover:text-tropis-700 transition-colors">Fasilitas</a>
+                <a href="#paket" class="hover:text-tropis-700 transition-colors">Pilihan Paket</a>
+                <a href="#cek-jadwal" class="hover:text-tropis-700 transition-colors">Cek Jadwal</a>
+                <a href="https://wa.me/6285338865436" target="_blank" rel="noopener noreferrer" 
+                   class="bg-tropis-700 hover:bg-tropis-800 text-white px-5 py-2.5 rounded-full font-semibold transition-all shadow-sm flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                    <span>Pesan Sekarang</span>
+                </a>
+            </nav>
+
+            <!-- Tombol Menu Mobile -->
+            <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden w-10 h-10 rounded-xl bg-krem-100 text-tropis-800 flex items-center justify-center hover:bg-krem-200 transition-colors">
+                <i class="fa-solid fa-bars text-lg" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-krem-50 border-b border-krem-200 px-4 py-4 space-y-2 shadow-lg">
+            <a href="#fasilitas" class="mobile-link block px-4 py-3 rounded-xl font-medium text-stone-700 hover:bg-krem-100 hover:text-tropis-800">Fasilitas Unggulan</a>
+            <a href="#paket" class="mobile-link block px-4 py-3 rounded-xl font-medium text-stone-700 hover:bg-krem-100 hover:text-tropis-800">Pilihan Paket & Tipe Sewa</a>
+            <a href="#cek-jadwal" class="mobile-link block px-4 py-3 rounded-xl font-medium text-stone-700 hover:bg-krem-100 hover:text-tropis-800">Cek Ketersediaan</a>
+            <a href="https://wa.me/6285338865436" target="_blank" rel="noopener noreferrer" 
+               class="flex items-center justify-center gap-2 w-full bg-tropis-700 text-white py-3 rounded-xl font-semibold mt-2 shadow-sm">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Pesan via WhatsApp</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
+        <!-- Latar Belakang Gradasi Tropis -->
+        <div class="absolute inset-0 bg-gradient-to-br from-tropis-900 via-tropis-800 to-tropis-900 z-0"></div>
+        <!-- Pola Aksen Halus -->
+        <div class="absolute inset-0 opacity-15 z-0" style="background-image: radial-gradient(#d4a359 1px, transparent 1px); background-size: 28px 28px;"></div>
+        <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-emas-500/20 rounded-full blur-3xl z-0"></div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid md:grid-cols-12 gap-10 items-center">
+                <!-- Kolom Teks Utama -->
+                <div class="md:col-span-7 text-center md:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-emas-400/30 text-emas-400 text-xs font-semibold px-4 py-1.5 rounded-full mb-6 backdrop-blur-sm">
+                        <i class="fa-solid fa-sparkles"></i>
+                        <span>Tarif Spesial Liburan Akhir Tahun & Tahun Baru</span>
+                    </div>
+                    
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-white leading-tight mb-5">
+                        Liburan Keluarga & Rombongan Nyaman di Lombok Tengah
+                    </h1>
+                    
+                    <p class="text-tropis-100 text-base sm:text-lg leading-relaxed max-w-xl mx-auto md:mx-0 mb-8">
+                        Nikmati suasana sejuk perbukitan dengan <strong class="text-white">3 kolam renang luas</strong>, kapasitas hingga <strong class="text-white">40 tamu</strong>, serta fasilitas hiburan lengkap di <strong class="text-white">Villa Pemotoh Hill</strong>.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-center justify-center md:justify-start gap-3.5">
+                        <a href="https://wa.me/6285338865436" target="_blank" rel="noopener noreferrer" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-emas-500 hover:bg-emas-600 text-white font-semibold px-7 py-4 rounded-2xl shadow-lg shadow-emas-900/20 transition-all active:scale-95">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>Pesan via WhatsApp</span>
+                        </a>
+                        <a href="#paket" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold px-7 py-4 rounded-2xl backdrop-blur-sm transition-all active:scale-95">
+                            <span>Lihat Paket</span>
+                            <i class="fa-solid fa-arrow-down text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kolom Visual / Kartu Info Cepat -->
+                <div class="md:col-span-5">
+                    <div class="bg-krem-50 p-3 rounded-3xl shadow-2xl border border-krem-200">
+                        <div class="relative rounded-2xl overflow-hidden aspect-[4/3] bg-tropis-800">
+                            <img src="https://placehold.co/800x600/1a3828/d4a359?text=Villa+Pemotoh+Hill" 
+                                 alt="Suasana Kolam Renang Villa Pemotoh Hill Lombok Tengah" 
+                                 class="w-full h-full object-cover"
+                                 onerror="this.src='https://placehold.co/800x600/224733/ffffff?text=Villa+Pemotoh+Hill';">
+                            <div class="absolute bottom-3 left-3 right-3 bg-tropis-900/85 backdrop-blur-md text-white p-3.5 rounded-xl flex items-center justify-between border border-white/10">
+                                <div>
+                                    <p class="text-[11px] text-emas-400 uppercase tracking-wider font-semibold">Kapasitas Maksimal</p>
+                                    <p class="font-bold text-sm sm:text-base">20 – 40 Tamu</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="text-[11px] text-tropis-100">Total Kamar</p>
+                                    <p class="font-bold text-sm sm:text-base text-emas-400">7 Kamar Tidur</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2 mt-3 text-center">
+                            <div class="bg-krem-100 rounded-xl py-2.5 px-2">
+                                <i class="fa-solid fa-water-ladder text-tropis-700 text-base mb-1"></i>
+                                <p class="text-[11px] font-semibold text-stone-700">3 Kolam</p>
+                            </div>
+                            <div class="bg-krem-100 rounded-xl py-2.5 px-2">
+                                <i class="fa-solid fa-microphone-lines text-tropis-700 text-base mb-1"></i>
+                                <p class="text-[11px] font-semibold text-stone-700">Karaoke</p>
+                            </div>
+                            <div class="bg-krem-100 rounded-xl py-2.5 px-2">
+                                <i class="fa-solid fa-wifi text-tropis-700 text-base mb-1"></i>
+                                <p class="text-[11px] font-semibold text-stone-700">Free Wi-Fi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Fasilitas Unggulan -->
+    <section id="fasilitas" class="py-16 md:py-24 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs font-bold uppercase tracking-widest text-emas-600">Kenyamanan Lengkap</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-tropis-900 mt-2 mb-3">Fasilitas Unggulan</h2>
+            <p class="text-stone-600 text-sm sm:text-base">Semua yang dibutuhkan untuk berkumpul bersama keluarga besar, reuni, atau acara gathering Anda.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Kartu 1 -->
+            <div class="bg-white p-6 rounded-3xl border border-krem-200 shadow-sm hover:shadow-md transition-shadow flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-tropis-50 text-tropis-700 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-person-swimming text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-tropis-900 text-lg mb-1">3 Kolam Renang</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Area kolam renang luas & estetik, cocok untuk berenang santai anak-anak maupun dewasa.</p>
+                </div>
+            </div>
+
+            <!-- Kartu 2 -->
+            <div class="bg-white p-6 rounded-3xl border border-krem-200 shadow-sm hover:shadow-md transition-shadow flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-tropis-50 text-tropis-700 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-users text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-tropis-900 text-lg mb-1">Kapasitas Besar</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Mampu menampung 20 hingga 40 tamu dengan nyaman untuk liburan keluarga besar maupun rombongan.</p>
+                </div>
+            </div>
+
+            <!-- Kartu 3 -->
+            <div class="bg-white p-6 rounded-3xl border border-krem-200 shadow-sm hover:shadow-md transition-shadow flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-tropis-50 text-tropis-700 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-microphone-lines text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-tropis-900 text-lg mb-1">Karaoke & Area TV</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Dilengkapi karaoke sound system dan ruang TV bersama agar momen berkumpul makin seru.</p>
+                </div>
+            </div>
+
+            <!-- Kartu 4 -->
+            <div class="bg-white p-6 rounded-3xl border border-krem-200 shadow-sm hover:shadow-md transition-shadow flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-tropis-50 text-tropis-700 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-wifi text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-tropis-900 text-lg mb-1">Free Wi-Fi</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Koneksi internet gratis di area villa untuk tetap terhubung dan berbagi momen liburan.</p>
+                </div>
+            </div>
+
+            <!-- Kartu 5 -->
+            <div class="bg-white p-6 rounded-3xl border border-krem-200 shadow-sm hover:shadow-md transition-shadow flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-tropis-50 text-tropis-700 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-utensils text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-tropis-900 text-lg mb-1">Peralatan Dapur & Makan</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Dapur dan perlengkapan makan lengkap untuk memasak hidangan favorit bersama rombongan.</p>
+                </div>
+            </div>
+
+            <!-- Kartu 6 -->
+            <div class="bg-white p-6 rounded-3xl border border-krem-200 shadow-sm hover:shadow-md transition-shadow flex items-start gap-4">
+                <div class="w-12 h-12 rounded-2xl bg-tropis-50 text-tropis-700 flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-spa text-xl"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-tropis-900 text-lg mb-1">Unit Terapi Kaki</h3>
+                    <p class="text-sm text-stone-600 leading-relaxed">Tersedia unit Foot Therapy untuk relaksasi kaki setelah seharian beraktivitas atau berwisata.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Pilihan Paket / Tipe Sewa -->
+    <section id="paket" class="py-16 md:py-24 bg-krem-100 border-y border-krem-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-emas-600">Pilihan Tipe Sewa</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-tropis-900 mt-2 mb-3">Sesuaikan dengan Rombongan Anda</h2>
+                <p class="text-stone-600 text-sm sm:text-base">Tersedia dua pilihan sewa fleksibel untuk keluarga inti maupun rombongan besar.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+                <!-- Tipe 1: Villa Utama -->
+                <div class="bg-white rounded-3xl p-7 sm:p-8 border border-krem-200 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="inline-block bg-tropis-50 text-tropis-700 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-4">
+                            Tipe 1 • Keluarga Inti
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-tropis-900 mb-2">Villa Utama</h3>
+                        <p class="text-stone-600 text-sm mb-6">Pilihan ideal untuk keluarga inti atau grup kecil yang ingin liburan tenang dan dekat area hiburan.</p>
+                        
+                        <ul class="space-y-3.5 mb-8 text-sm sm:text-base text-stone-700">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-tropis-600 mt-1 shrink-0"></i>
+                                <span><strong>3 Kamar Tidur</strong> (1 Family Room + 2 Suite Rooms)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-tropis-600 mt-1 shrink-0"></i>
+                                <span>Dekat dengan area <strong>Karaoke / TV</strong></span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-tropis-600 mt-1 shrink-0"></i>
+                                <span>Cocok untuk keluarga inti / grup kecil</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-tropis-600 mt-1 shrink-0"></i>
+                                <span>Free Wi-Fi & akses peralatan dapur lengkap</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/6285338865436?text=Halo%2C%20saya%20ingin%20tanya%20ketersediaan%20dan%20harga%20Tipe%201%20(Villa%20Utama)%20di%20Villa%20Pemotoh%20Hill." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center gap-2 bg-tropis-700 hover:bg-tropis-800 text-white font-semibold py-4 px-5 rounded-2xl transition-all shadow-sm active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Tanya Harga & Tanggal</span>
+                    </a>
+                </div>
+
+                <!-- Tipe 2: Full Villa (All Access) -->
+                <div class="bg-tropis-900 text-white rounded-3xl p-7 sm:p-8 border-2 border-emas-400 shadow-xl relative flex flex-col justify-between">
+                    <div class="absolute -top-3.5 right-6 bg-emas-500 text-white text-[11px] font-bold uppercase tracking-wider px-4 py-1 rounded-full shadow">
+                        Paling Favorit
+                    </div>
+
+                    <div>
+                        <div class="inline-block bg-white/10 text-emas-400 text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-4">
+                            Tipe 2 • All Access
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">Full Villa</h3>
+                        <p class="text-tropis-100 text-sm mb-6">Seluruh area villa untuk privasi penuh rombongan besar, acara gathering, atau liburan keluarga besar.</p>
+                        
+                        <ul class="space-y-3.5 mb-8 text-sm sm:text-base text-tropis-50">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emas-400 mt-1 shrink-0"></i>
+                                <span>Seluruh area villa, total <strong>7 Kamar Tidur</strong></span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emas-400 mt-1 shrink-0"></i>
+                                <span>Estimasi kapasitas <strong>30–40 tamu</strong> (nyaman untuk rombongan/gathering)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emas-400 mt-1 shrink-0"></i>
+                                <span>Bebas akses semua fasilitas & <strong>3 Kolam Renang</strong></span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-emas-400 mt-1 shrink-0"></i>
+                                <span>Karaoke, Dapur Lengkap, Wi-Fi & Terapi Kaki</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <a href="https://wa.me/6285338865436?text=Halo%2C%20saya%20ingin%20tanya%20ketersediaan%20dan%20harga%20Tipe%202%20(Full%20Villa%20-%207%20Kamar)%20di%20Villa%20Pemotoh%20Hill." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center gap-2 bg-emas-500 hover:bg-emas-600 text-white font-semibold py-4 px-5 rounded-2xl transition-all shadow-md active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Tanya Harga & Tanggal</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Form Cepat Cek Ketersediaan -->
+    <section id="cek-jadwal" class="py-16 md:py-24 max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-krem-200 shadow-lg">
+            <div class="text-center mb-8">
+                <span class="text-xs font-bold uppercase tracking-widest text-emas-600">Booking Mudah</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-tropis-900 mt-1 mb-2">Cek Ketersediaan Jadwal</h2>
+                <p class="text-stone-600 text-sm">Isi data singkat di bawah, lalu pesan otomatis akan terbuka di WhatsApp kami.</p>
+            </div>
+
+            <form id="booking-form" class="space-y-5">
+                <!-- Nama -->
+                <div>
+                    <label for="nama" class="block text-sm font-semibold text-stone-700 mb-1.5">Nama Lengkap</label>
+                    <input type="text" id="nama" required placeholder="Contoh: Budi Santoso"
+                           class="w-full px-4 py-3.5 rounded-2xl border border-krem-200 bg-krem-50 text-stone-800 focus:outline-none focus:ring-2 focus:ring-tropis-600 focus:bg-white transition-all">
+                </div>
+
+                <!-- Pilihan Tipe -->
+                <div>
+                    <label for="tipe" class="block text-sm font-semibold text-stone-700 mb-1.5">Pilihan Tipe Sewa</label>
+                    <select id="tipe" required
+                            class="w-full px-4 py-3.5 rounded-2xl border border-krem-200 bg-krem-50 text-stone-800 focus:outline-none focus:ring-2 focus:ring-tropis-600 focus:bg-white transition-all">
+                        <option value="Tipe 1 - Villa Utama (3 Kamar)">Tipe 1 - Villa Utama (3 Kamar)</option>
+                        <option value="Tipe 2 - Full Villa (7 Kamar - All Access)">Tipe 2 - Full Villa (7 Kamar - All Access)</option>
+                    </select>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <!-- Tanggal Check-in -->
+                    <div>
+                        <label for="checkin" class="block text-sm font-semibold text-stone-700 mb-1.5">Tanggal Check-in</label>
+                        <input type="date" id="checkin" required
+                               class="w-full px-4 py-3.5 rounded-2xl border border-krem-200 bg-krem-50 text-stone-800 focus:outline-none focus:ring-2 focus:ring-tropis-600 focus:bg-white transition-all">
+                    </div>
+
+                    <!-- Jumlah Tamu -->
+                    <div>
+                        <label for="tamu" class="block text-sm font-semibold text-stone-700 mb-1.5">Perkiraan Jumlah Tamu</label>
+                        <input type="number" id="tamu" min="1" max="50" required placeholder="Contoh: 25"
+                               class="w-full px-4 py-3.5 rounded-2xl border border-krem-200 bg-krem-50 text-stone-800 focus:outline-none focus:ring-2 focus:ring-tropis-600 focus:bg-white transition-all">
+                    </div>
+                </div>
+
+                <!-- Notifikasi Error Inline (Pengganti alert) -->
+                <div id="form-feedback" class="hidden text-sm text-red-700 bg-red-50 border border-red-200 px-4 py-3 rounded-xl"></div>
+
+                <button type="submit"
+                        class="w-full bg-tropis-700 hover:bg-tropis-800 text-white font-semibold py-4 px-6 rounded-2xl shadow-md transition-all flex items-center justify-center gap-2.5 active:scale-95">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span>Cek Jadwal via WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer & Kontak -->
+    <footer class="bg-tropis-900 text-tropis-100 py-12 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2.5 mb-3">
+                    <div class="w-8 h-8 rounded-lg bg-emas-500 text-white flex items-center justify-center">
+                        <i class="fa-solid fa-mountain-sun text-sm"></i>
+                    </div>
+                    <span class="font-serif font-bold text-xl text-white">Villa Pemotoh Hill</span>
+                </div>
+                <p class="text-sm text-tropis-100/80 mb-1">
+                    <i class="fa-solid fa-location-dot text-emas-400 mr-1.5"></i>
+                    Lombok Tengah, Nusa Tenggara Barat
+                </p>
+                <p class="text-sm text-tropis-100/80">
+                    <i class="fa-brands fa-whatsapp text-emas-400 mr-1.5"></i>
+                    Booking WhatsApp: 
+                    <a href="https://wa.me/6285338865436" target="_blank" rel="noopener noreferrer" class="font-semibold text-white hover:text-emas-400 underline underline-offset-2">085 338 865 436</a>
+                </p>
+            </div>
+
+            <div class="max-w-sm bg-white/5 border border-white/10 rounded-2xl p-4 text-sm">
+                <p class="text-emas-400 font-semibold mb-1">
+                    <i class="fa-solid fa-gift mr-1"></i> Info Promo Liburan
+                </p>
+                <p class="text-tropis-100/90">Tersedia tarif spesial untuk liburan akhir tahun & Tahun Baru. Hubungi kami lebih awal untuk mengamankan tanggal pilihan Anda.</p>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto border-t border-white/10 mt-10 pt-6 text-center text-xs text-tropis-100/60">
+            &copy; <span id="year"></span> Villa Pemotoh Hill. Semua hak dilindungi.
+        </div>
+    </footer>
+
+    <!-- Script Interaksi -->
+    <script>
+        // Set tahun otomatis di footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Toggle Menu Mobile
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            menuIcon.className = isHidden ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-lg';
+        });
+
+        // Tutup menu mobile setelah klik tautan
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-lg';
+            });
+        });
+
+        // Atur tanggal minimal hari ini pada input tanggal
+        const checkinInput = document.getElementById('checkin');
+        const today = new Date().toISOString().split('T')[0];
+        checkinInput.setAttribute('min', today);
+
+        // Logika Form Cek Ketersediaan -> Redirect ke WhatsApp
+        const bookingForm = document.getElementById('booking-form');
+        const feedbackBox = document.getElementById('form-feedback');
+
+        bookingForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            feedbackBox.classList.add('hidden');
+
+            const nama = document.getElementById('nama').value.trim();
+            const tipe = document.getElementById('tipe').value;
+            const checkin = document.getElementById('checkin').value;
+            const tamu = document.getElementById('tamu').value.trim();
+
+            if (!nama || !checkin || !tamu) {
+                feedbackBox.textContent = 'Mohon lengkapi seluruh kolom sebelum mengecek jadwal.';
+                feedbackBox.classList.remove('hidden');
+                return;
+            }
+
+            // Format tanggal agar mudah dibaca (DD/MM/YYYY)
+            const [year, month, day] = checkin.split('-');
+            const formattedDate = `${day}/${month}/${year}`;
+
+            // Susun pesan WhatsApp rapi
+            const message = 
+`Halo Villa Pemotoh Hill, saya ingin cek ketersediaan jadwal:
+
+• Nama: ${nama}
+• Pilihan Tipe: ${tipe}
+• Tanggal Check-in: ${formattedDate}
+• Jumlah Tamu: ${tamu} orang
+
+Mohon informasi ketersediaan dan tarifnya. Terima kasih.`;
+
+            const waUrl = `https://wa.me/6285338865436?text=${encodeURIComponent(message)}`;
+            window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+    </script>
